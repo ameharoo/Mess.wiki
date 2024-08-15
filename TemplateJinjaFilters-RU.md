@@ -1,6 +1,6 @@
 # Фильтры, доступные в шаблонах
 
-[EN](TemplateJinjaFilters.md) [RU](TemplateJinjaFilters-RU.md) 
+[EN](TemplateJinjaFilters) [RU](TemplateJinjaFilters-RU) 
 
 Помимо [стандартных фильтров Jinja](https://jinja.palletsprojects.com/en/3.1.x/templates/#builtin-filters), Mess добавляет свои, созданные специально для работы с сообщениями. 
 

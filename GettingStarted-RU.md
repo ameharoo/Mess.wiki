@@ -66,4 +66,4 @@ python mess.py cpp ./output.cpp ./source.ini
 
 ---
 
-[Вернуться к: Главная](Home-RU.md) | Начало работы
+[Вернуться к: Главная](Home-RU) | Начало работы

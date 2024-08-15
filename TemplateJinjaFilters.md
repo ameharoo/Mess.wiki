@@ -2,7 +2,7 @@ Here's the translated page:
 
 # Filters Available in Templates
 
-[EN](TemplateJinjaFilters.md) [RU](TemplateJinjaFilters-RU.md) 
+[EN](TemplateJinjaFilters) [RU](TemplateJinjaFilters-RU) 
 
 In addition to the [standard Jinja filters](https://jinja.palletsprojects.com/en/3.1.x/templates/#builtin-filters), Mess adds its own filters specifically designed for working with messages.
 

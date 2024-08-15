@@ -9,13 +9,13 @@ Here you will find all the necessary information to get started with Mess and cu
 
 ## Main Sections
 
-- [Introduction to Mess](Home.md): Key concepts and principles of operation.
-- [Implementing Your Own Backend](CreatingBackend.md): A detailed guide on creating your own backend.
-- [Filters in Templates](TemplateJinjaFilters.md): Description of available filters for working with messages.
+- [Introduction to Mess](Home): Key concepts and principles of operation.
+- [Implementing Your Own Backend](CreatingBackend): A detailed guide on creating your own backend.
+- [Filters in Templates](TemplateJinjaFilters): Description of available filters for working with messages.
 
 ## Step-by-Step Guide
 
-- [First Project with Mess](GettingStarted.md): Step by step from installation to creating your first project.
+- [First Project with Mess](GettingStarted): Step by step from installation to creating your first project.
 
 ## Additional Resources
 
@@ -27,4 +27,4 @@ If you have any questions or suggestions, please create an issue in the [GitHub 
 
 ---
 
-[Home](Home.md) | [Next article: Implementing Your Own Backend](CreatingBackend.md)
+[Home](Home) | [Next article: Implementing Your Own Backend](CreatingBackend)

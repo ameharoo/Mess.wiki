@@ -1,5 +1,5 @@
 # Implementing Your Own Backend
-[EN](CreatingBackend.md) [RU](CreatingBackend-RU.md) 
+[EN](CreatingBackend) [RU](CreatingBackend-RU) 
 
 _Relevant as of version 1.0.0_
 
@@ -50,7 +50,7 @@ The `path_to_templates` field specifies the location of the backend's template f
 In this example, the `MyLangBackend::render_message` method is deliberately left in, although it could be omitted here. This was done to show that there is an opportunity to override the default algorithm instead (see the graph above).
 
 > :raised_hands:
-A full description of the base class `Backend` [can be found here](Backend.py.md) or in the `Backend.py` file.
+A full description of the base class `Backend` [can be found here](Backend.py) or in the `Backend.py` file.
 
 ## 2. Implementing All Messages for MyLangBackend
 
@@ -62,7 +62,7 @@ This was done so that when a new message is added to `base.py`, and it does not 
 In the `/messages/` directory, create a `mylang.py` file where **all** messages from `base.py` are implemented. The main task here is to override the `base.Message::render` and `base.Message::get_render_template` methods, where the exception is thrown.
 
 > :raised_hands:
-A list of all built-in messages registered in Mess [can be found here](BuiltinMessages.md) or in the `messages/base.py` file.
+A list of all built-in messages registered in Mess [can be found here](BuiltinMessages) or in the `messages/base.py` file.
 
 Here is an example of such a message (taken from `imhex.py`):
 
@@ -113,7 +113,7 @@ The template is greatly simplified for better understanding (for example, it lac
 This template implements a structure with a mangled message name using the `message_type` filter and the fields of this message.
 
 > :raised_hands:
-A full list of filters [can be found here](TemplateJinjaFilters.md) or in the `filters.py` file.
+A full list of filters [can be found here](TemplateJinjaFilters) or in the `filters.py` file.
 
 <br>
 --
@@ -124,4 +124,4 @@ A full list of filters [can be found here](TemplateJinjaFilters.md) or in the `f
 
 ---
 
-[Back to: Home](Home.md) | Implementing Your Own Backend
+[Back to: Home](Home) | Implementing Your Own Backend

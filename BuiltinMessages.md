@@ -1,5 +1,5 @@
 # Built-in Messages
-[EN](BuiltinMessages.md) [RU](BuiltinMessages-RU.md)
+[EN](BuiltinMessages) [RU](BuiltinMessages-RU)
 
 _Applicable since version 1.0.0_
 
