@@ -1,5 +1,5 @@
 # Welcome to the Mess Documentation
-[EN](Home.md) [RU](Home-RU.md)
+[EN](Home) [RU](Home-RU)
 
 Mess (Messages Embedded Style Serialization) is a powerful, extensible, and language-neutral tool for protocol description. Originally developed for a smart home project, it can be used in a variety of other applications.
 
